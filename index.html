@@ -1,1 +1,181 @@
-<link rel="stylesheet" href="assets/style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AISW Arena Season 2 | Thank You</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <style>
+        .home-header {
+            text-align: center;
+            padding: 50px 20px 25px;
+        }
+
+        .home-header h1 {
+            color: #f9badd;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+        }
+
+        .home-message {
+            max-width: 800px;
+            margin: 20px auto;
+            line-height: 1.8;
+        }
+
+        .artist-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .artist-card {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            color: #f9badd;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(249, 186, 221, 0.3);
+            border-radius: 18px;
+            padding: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .artist-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 25px rgba(249, 186, 221, 0.3);
+        }
+
+        .artist-card img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+
+        .artist-card h2 {
+            font-size: 1.2rem;
+            margin: 15px 0 8px;
+        }
+
+        .artist-card p {
+            font-size: 0.9rem;
+            color: #e5cde8;
+        }
+
+        .home-footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #f9badd;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="home-header">
+
+        <h1>AISW Arena — Season 2</h1>
+
+        <h2>A Thank You From Our Hearts</h2>
+
+        <div class="home-message">
+            <p>
+                To every incredible artist who has been
+                part of AISW Arena Season 2, thank you
+                for sharing your creativity, imagination,
+                passion and talent with us.
+            </p>
+
+            <p>
+                Every creation, every challenge and every
+                moment has helped make this season
+                something truly special.
+            </p>
+
+            <p>
+                As a little token of our appreciation,
+                we have created a personalised keepsake
+                for each of you.
+            </p>
+
+            <p>
+                Find your name below and open your
+                special thank-you gift.
+            </p>
+
+            <p>
+                With love,<br>
+                <strong>Azuhre &amp; Laufeena</strong>
+            </p>
+        </div>
+
+        <h2>Our Wonderful Artists</h2>
+
+        <p>20 Artists. 20 Keepsakes. One Incredible Season.</p>
+
+    </header>
+
+    <main class="artist-gallery" id="artistGallery">
+    </main>
+
+    <footer class="home-footer">
+        <p>Thank you for being part of our journey.</p>
+        <p>Made with love by Azuhre &amp; Laufeena</p>
+        <p>AISW Arena — Season 2</p>
+    </footer>
+
+    <script>
+        const artists = [
+            ["Almost Human", "almost-human"],
+            ["Azuhre", "azuhre"],
+            ["Caeprecious", "caeprecious"],
+            ["Dani Spectrum", "dani-spectrum"],
+            ["DarthLobster", "darthlobster"],
+            ["Davidlah", "davidlah"],
+            ["Galaxy Thieves", "galaxy-thieves"],
+            ["Grey Feather", "grey-feather"],
+            ["Iamtheeviltwin", "iamtheeviltwin"],
+            ["Iroka", "iroka"],
+            ["Laufeena", "laufeena"],
+            ["Lillian", "lillian"],
+            ["Lone Thought Nothings", "lone-thought-nothings"],
+            ["Madcat", "madcat"],
+            ["MiMa", "mima"],
+            ["Missy Lanius", "missy-lanius"],
+            ["Nuvia", "nuvia"],
+            ["Renegade", "renegade"],
+            ["S3BAS71AN", "s3bas71an"],
+            ["Sparrow", "sparrow"]
+        ];
+
+        const gallery = document.getElementById("artistGallery");
+
+        artists.forEach(([name, folder]) => {
+            const card = document.createElement("a");
+
+            card.className = "artist-card";
+            card.href = `artists/${folder}/index.html`;
+
+            card.innerHTML = `
+                <img
+                    src="artists/${folder}/Artwork_Preview.png"
+                    alt="${name}'s personalised artwork"
+                    loading="lazy"
+                >
+                <h2>${name}</h2>
+                <p>Open your special gift ♡</p>
+            `;
+
+            gallery.appendChild(card);
+        });
+    </script>
+
+</body>
+</html>
