@@ -35,7 +35,7 @@ document.body.innerHTML = `
                     controls
                     playsinline
                     preload="metadata"
-                    poster="cover_preview.jpg"
+                    poster="cover_preview.png"
                 >
                     <source
                         src="Thank_You_Animation.mp4"
