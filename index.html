@@ -122,10 +122,28 @@
 
     </header>
 
-    <main class="artist-gallery" id="artistGallery">
-        <audio id="backgroundMusic" loop>
-          <source src="assets/backgroundMusic.mp3" type="audio/mpeg">
+    
+    <div style="text-align: center; margin: 20px auto;">
+
+        <audio id="backgroundMusic" preload="none" loop>
+            <source
+                src="assets/backgroundMusic.mp3"
+                type="audio/mpeg"
+            >
         </audio>
+    
+        <button
+            id="musicToggle"
+            class="replay"
+            type="button"
+            aria-pressed="false"
+        >
+            ♫ Play background music
+        </button>
+
+    </div>
+
+    <main class="artist-gallery" id="artistGallery">
     </main>
 
     <footer class="home-footer">
@@ -180,6 +198,8 @@
             gallery.appendChild(card);
         });
     </script>
-
+    
+    <script src="assets/music.js"></script>
+    
 </body>
 </html>
