@@ -9,115 +9,117 @@
   <link rel="stylesheet" href="../../assets/style.css">
 </head>
 
-<body data-artist="caeprecious">
+  <body data-artist="caeprecious" data-artist-name="Caeprecious">
 
-  <main>
+    <main>
 
-    <audio id="backgroundMusic" loop>
-      <source src="../../assets/backgroundMusic.mp3" type="audio/mpeg">
-    </audio>
+      <audio id="backgroundMusic" loop>
+        <source src="../../assets/backgroundMusic.mp3" type="audio/mpeg">
+      </audio>
 
-    <section id="cardSection" aria-label="Animated thank-you card">
+      <section id="cardSection" aria-label="Animated thank-you card">
 
-      <p class="eyebrow">A card from the heart</p>
+        <p class="eyebrow">A card from the heart</p>
 
-      <h1>For Caeprecious ✧</h1>
+        <h1>For Caeprecious ✧</h1>
 
-      <p class="subtitle">
-        A small thank-you, made with love.
-        Watch until the end to reveal a special
-        piece of artwork you can keep.
-      </p>
+        <p class="subtitle">
+          A small thank-you, made with love.
+          Watch until the end to reveal a special
+          piece of artwork you can keep.
+        </p>
 
-      <div class="stage">
+        <div class="stage">
 
-        <video id="cardVideo"
+          <video id="cardVideo"
                controls
                playsinline
                preload="metadata"
                poster="cover_preview.jpg">
 
-          <source src="Thank_You_Animation.mp4" type="video/mp4">
+            <source src="Thank_You_Animation.mp4" type="video/mp4">
 
-          Your browser does not support HTML5 video.
+              Your browser does not support HTML5 video.
 
-        </video>
+          </video>
 
-      </div>
+        </div>
 
-      <p class="hint" id="status" role="status">
-        Press play to open your card.
-        Turn your sound on for the little surprise!
-      </p>
-
-    </section>
-
-    <section id="finalGift" aria-label="Your artwork gift" aria-hidden="true">
-
-      <img class="artwork"
-           src="Artwork_Preview.jpg"
-           alt="Your personalised artwork">
-
-      <h2 class="gift-caption">This is for You! ♡</h2>
-
-      <div class="secure-gift">
-
-        <h3>♡ Your private keepsake ♡</h3>
-
-        <p>
-          This artwork was made especially for you.
-          Enter your access code to download
-          your original full-resolution artwork.
+        <p class="hint" id="status" role="status">
+          Press play to open your card.
+          Turn your sound on for the little surprise!
         </p>
 
-        <form id="unlockForm">
+      </section>
 
-          <input type="password"
-                 id="accessCode"
-                 name="accessCode"
-                 placeholder="Enter your access code"
-                 aria-label="Access code"
-                 autocomplete="off"
-                 required>
+      <section id="finalGift" aria-label="Your artwork gift" aria-hidden="true">
 
-          <button id="unlockButton"
-                  class="download"
-                  type="submit"
-                  disabled>
+        <img class="artwork"
+             src="Artwork_Preview.jpg"
+             alt="Your personalised artwork">
 
-            ♡ Unlock &amp; Download Artwork
+        <h2 class="gift-caption">This is for You! ♡</h2>
 
-          </button>
+        <div class="secure-gift">
+  
+          <h3>♡ Your private keepsake ♡</h3>
 
-        </form>
+          <p>
+            This artwork was made especially for you.
+            Enter your access code to download
+            your original full-resolution artwork.
+          </p>
 
-        <p id="unlockStatus" role="status" aria-live="polite"></p>
+          <form id="unlockForm">
 
-        <p class="copyright">
-          A personal gift for Caeprecious.<br>
-          With love, Azuhre &amp; Laufeena.<br>
-          All rights reserved by the original artist.
-        </p>
+            <input type="password"
+                   id="accessCode"
+                   name="accessCode"
+                   placeholder="Enter your access code"
+                   aria-label="Access code"
+                   autocomplete="off"
+                   required>
 
-      </div>
+            <button id="unlockButton"
+                    class="download"
+                    type="submit"
+                    disabled>
 
-      <button id="replayButton" class="replay" type="button">
-        ↻ Watch the card again
-      </button>
+              ♡ Unlock &amp; Download Artwork
 
-    </section>
+            </button>
 
-    <a href="../../index.html"
-       class="replay"
-       style="width: fit-content; text-decoration: none;">
+          </form>
 
-      ← Back to all artists
+          <p id="unlockStatus" role="status" aria-live="polite"></p>
 
-    </a>
+          <p class="copyright">
+            A personal gift for Caeprecious.<br>
+            With love, Azuhre &amp; Laufeena.<br>
+            All rights reserved by the original artist.
+          </p>
 
-  </main>
+        </div>
 
-  <script src="../../assets/card.js"></script>
+        <button id="replayButton" class="replay" type="button">
+          ↻ Watch the card again
+        </button>
 
-</body>
+      </section>
+
+      <a href="../../index.html"
+         class="replay"
+         style="width: fit-content; text-decoration: none;">
+
+        ← Back to all artists
+
+      </a>
+
+    </main>
+
+      <script src="../../assets/artist-template.js"></script>
+      <script src="../../assets/card.js"></script>
+      <script src="../../assets/music.js"></script>
+
+  </body>
 </html>
